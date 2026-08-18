@@ -1,5 +1,5 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using SosyalMedya.models;
+using SosyalMedya.Models;
 using SosyalMedya.Services;
 
 namespace SosyalMedya.Controllers

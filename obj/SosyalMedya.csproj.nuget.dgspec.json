@@ -1,35 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\bilal\\source\\repos\\SosyalMedya\\SosyalMedya.csproj": {}
+    "/Users/ahmet/Desktop/net-project/sosyalMedya/SosyalMedya.csproj": {}
   },
   "projects": {
-    "C:\\Users\\bilal\\source\\repos\\SosyalMedya\\SosyalMedya.csproj": {
+    "/Users/ahmet/Desktop/net-project/sosyalMedya/SosyalMedya.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\bilal\\source\\repos\\SosyalMedya\\SosyalMedya.csproj",
+        "projectUniqueName": "/Users/ahmet/Desktop/net-project/sosyalMedya/SosyalMedya.csproj",
         "projectName": "SosyalMedya",
-        "projectPath": "C:\\Users\\bilal\\source\\repos\\SosyalMedya\\SosyalMedya.csproj",
-        "packagesPath": "C:\\Users\\bilal\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\bilal\\source\\repos\\SosyalMedya\\obj\\",
+        "projectPath": "/Users/ahmet/Desktop/net-project/sosyalMedya/SosyalMedya.csproj",
+        "packagesPath": "/var/folders/3m/pb92wmv51h32v777tx73cv4m0000gn/T/cursor-sandbox-cache/6c06520cc6bfc019ca5a9b09ea996119/nuget",
+        "outputPath": "/Users/ahmet/Desktop/net-project/sosyalMedya/obj/",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\bilal\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "/Users/ahmet/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net10.0": {
+            "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {}
           }
@@ -44,10 +39,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.200"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
+          "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
             "EntityFrameworkCore.Jet.Data": {
@@ -96,7 +92,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/Users/ahmet/.dotnet/sdk/10.0.400/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

@@ -1,4 +1,4 @@
-﻿using SosyalMedya.models;
+﻿using SosyalMedya.Models;
 
 namespace SosyalMedya.Services
 {

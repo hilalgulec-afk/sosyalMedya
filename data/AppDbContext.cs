@@ -1,5 +1,4 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using SosyalMedya.models;
 using SosyalMedya.Models;
 
 namespace SosyalMedya.data
