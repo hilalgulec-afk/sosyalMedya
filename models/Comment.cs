@@ -1,4 +1,4 @@
-﻿namespace SosyalMedya.models
+﻿namespace SosyalMedya.Models
 {
     public class Comment
     {

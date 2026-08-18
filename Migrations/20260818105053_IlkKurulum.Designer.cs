@@ -25,7 +25,7 @@ namespace SosyalMedya.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("SosyalMedya.models.Comment", b =>
+            modelBuilder.Entity("SosyalMedya.Models.Comment", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -53,7 +53,7 @@ namespace SosyalMedya.Migrations
                     b.ToTable("Comments");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.Post", b =>
+            modelBuilder.Entity("SosyalMedya.Models.Post", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -81,7 +81,7 @@ namespace SosyalMedya.Migrations
                     b.ToTable("Posts");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.User", b =>
+            modelBuilder.Entity("SosyalMedya.Models.User", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -112,7 +112,7 @@ namespace SosyalMedya.Migrations
                     b.ToTable("Users");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.UserFollow", b =>
+            modelBuilder.Entity("SosyalMedya.Models.UserFollow", b =>
                 {
                     b.Property<int>("FollowerId")
                         .HasColumnType("int");
@@ -130,18 +130,18 @@ namespace SosyalMedya.Migrations
                     b.ToTable("UserFollows");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.Comment", b =>
+            modelBuilder.Entity("SosyalMedya.Models.Comment", b =>
                 {
-                    b.HasOne("SosyalMedya.models.Post", null)
+                    b.HasOne("SosyalMedya.Models.Post", null)
                         .WithMany("Comments")
                         .HasForeignKey("PostId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.Post", b =>
+            modelBuilder.Entity("SosyalMedya.Models.Post", b =>
                 {
-                    b.HasOne("SosyalMedya.models.User", "User")
+                    b.HasOne("SosyalMedya.Models.User", "User")
                         .WithMany("Posts")
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -150,15 +150,15 @@ namespace SosyalMedya.Migrations
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.UserFollow", b =>
+            modelBuilder.Entity("SosyalMedya.Models.UserFollow", b =>
                 {
-                    b.HasOne("SosyalMedya.models.User", "Followee")
+                    b.HasOne("SosyalMedya.Models.User", "Followee")
                         .WithMany()
                         .HasForeignKey("FolloweeId")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
-                    b.HasOne("SosyalMedya.models.User", "Follower")
+                    b.HasOne("SosyalMedya.Models.User", "Follower")
                         .WithMany()
                         .HasForeignKey("FollowerId")
                         .OnDelete(DeleteBehavior.Restrict)
@@ -169,12 +169,12 @@ namespace SosyalMedya.Migrations
                     b.Navigation("Follower");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.Post", b =>
+            modelBuilder.Entity("SosyalMedya.Models.Post", b =>
                 {
                     b.Navigation("Comments");
                 });
 
-            modelBuilder.Entity("SosyalMedya.models.User", b =>
+            modelBuilder.Entity("SosyalMedya.Models.User", b =>
                 {
                     b.Navigation("Posts");
                 });
