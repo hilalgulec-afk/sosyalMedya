@@ -1,0 +1,10 @@
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.csproj.AssemblyReference.cache
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.AssemblyInfoInputs.cache
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.AssemblyInfo.cs
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.csproj.CoreCompileInputs.cache
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.RazorAssemblyInfo.cache
+C:\Users\bilal\source\repos\SosyalMedya\obj\Debug\net10.0\SosyalMedya.RazorAssemblyInfo.cs
